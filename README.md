@@ -1,330 +1,153 @@
 # Asik-Games-Public
-Collecting workspace information```markdown
-# API Documentation
+# Asik Games API
 
-## GraphQL Server
+API documentation for Asik Games  
+Version: 1.0.0
 
-### Endpoint
-```
-POST /graphql
-```
+## Authentication
+
+All authenticated endpoints require a JWT token sent as a Bearer token in the Authorization header.
+
+## Endpoints
 
 ### Authentication
-All requests must include an `Authorization` header with a valid Bearer token.
 
-### Queries
+#### Login a user
+`POST /api/login`
 
-#### `getUserByName(name: String): [User]`
-Fetch users by their name or username.
+Authenticate a user and return a JWT token.
 
-**Arguments:**
-- `name` (String): The name or username of the user.
-
-**Response:**
+**Request Body:**
 ```json
 {
-  "data": {
-    "getUserByName": [
-      {
-        "_id": "string",
-        "name": "string",
-        "username": "string",
-        "email": "string",
-        "bio": "string",
-        "isFollowed": "boolean"
-      }
-    ]
-  }
+  "email": "string",
+  "password": "string"
 }
 ```
 
-#### `getUserById(userId: ID): UserFollow`
-Fetch a user by their ID.
+**Responses:**
 
-**Arguments:**
-- `userId` (ID): The ID of the user.
+| Status | Description | Schema |
+|--------|-------------|---------|
+| 200 | Successful login | `{ "message": "string", "access_token": "string" }` |
+| 401 | Invalid email/password | - |
 
-**Response:**
+#### Register a user
+`POST /api/register`
+
+Register a user and return the user object.
+
+**Request Body:**
 ```json
 {
-  "data": {
-    "getUserById": {
-      "_id": "string",
-      "name": "string",
-      "username": "string",
-      "email": "string",
-      "followersDetail": [
-        {
-          "_id": "string",
-          "name": "string",
-          "username": "string",
-          "email": "string",
-          "bio": "string"
-        }
-      ],
-      "followingsDetail": [
-        {
-          "_id": "string",
-          "name": "string",
-          "username": "string",
-          "email": "string",
-          "bio": "string"
-        }
-      ]
-    }
-  }
+  "username": "string",
+  "email": "string",
+  "password": "string"
 }
 ```
 
-#### `getCurrentUser: CurrentUser`
-Fetch the current authenticated user.
+**Responses:**
 
-**Response:**
+| Status | Description | Schema |
+|--------|-------------|---------|
+| 201 | Successful registration | `{ "message": "string", "user": User }` |
+| 400 | Invalid data | - |
+
+### Products
+
+#### Get all products
+`GET /api/products`
+
+**Responses:**
+
+| Status | Description | Schema |
+|--------|-------------|---------|
+| 200 | List of products | `Array<Product>` |
+
+#### Get product by slug
+`GET /api/products/{slug}`
+
+**Parameters:**
+
+| Name | In | Type | Required | Description |
+|------|----|----|----------|-------------|
+| slug | path | string | Yes | The slug of the product |
+
+**Responses:**
+
+| Status | Description | Schema |
+|--------|-------------|---------|
+| 200 | Successful request | Product |
+| 404 | Product not found | - |
+
+#### Create a new product
+`POST /api/products`
+
+**Authentication required**
+
+**Request Body:**
 ```json
 {
-  "data": {
-    "getCurrentUser": {
-      "_id": "string",
-      "name": "string",
-      "username": "string",
-      "email": "string",
-      "bio": "string",
-      "followersDetail": [
-        {
-          "_id": "string",
-          "name": "string",
-          "username": "string",
-          "email": "string",
-          "bio": "string"
-        }
-      ],
-      "followingsDetail": [
-        {
-          "_id": "string",
-          "name": "string",
-          "username": "string",
-          "email": "string",
-          "bio": "string"
-        }
-      ]
-    }
-  }
+  "name": "string",
+  "description": "string",
+  "price": "number",
+  "imageUrl": "string (optional)",
+  "category": "string (optional)"
 }
 ```
 
-#### `posts: [Post]`
-Fetch all posts.
+**Responses:**
 
-**Response:**
+| Status | Description | Schema |
+|--------|-------------|---------|
+| 201 | Product created successfully | Product |
+
+### Wishlists
+
+#### Get user wishlists
+`GET /api/wishlists`
+
+**Authentication required**
+
+**Responses:**
+
+| Status | Description | Schema |
+|--------|-------------|---------|
+| 200 | List of wishlists | `Array<Wishlist>` |
+
+## Models
+
+### Product
 ```json
 {
-  "data": {
-    "posts": [
-      {
-        "_id": "string",
-        "content": "string",
-        "tags": ["string"],
-        "imgUrl": "string",
-        "authorId": "string",
-        "comments": [
-          {
-            "content": "string",
-            "username": "string",
-            "createdAt": "string",
-            "updatedAt": "string"
-          }
-        ],
-        "likes": [
-          {
-            "username": "string",
-            "createdAt": "string",
-            "updatedAt": "string"
-          }
-        ],
-        "isLiked": "boolean",
-        "likeCount": "number",
-        "createdAt": "string",
-        "updatedAt": "string",
-        "userDetail": {
-          "_id": "string",
-          "name": "string",
-          "username": "string",
-          "bio": "string"
-        },
-        "userComments": [
-          {
-            "username": "string",
-            "bio": "string"
-          }
-        ]
-      }
-    ]
-  }
+  "_id": "string",
+  "name": "string",
+  "description": "string",
+  "price": "number",
+  "imageUrl": "string",
+  "category": "string",
+  "slug": "string",
+  "createdAt": "date-time",
+  "updatedAt": "date-time"
 }
 ```
 
-#### `postById(postId: ID): Post`
-Fetch a post by its ID.
-
-**Arguments:**
-- `postId` (ID): The ID of the post.
-
-**Response:**
+### Wishlist
 ```json
 {
-  "data": {
-    "postById": {
-      "_id": "string",
-      "content": "string",
-      "tags": ["string"],
-      "imgUrl": "string",
-      "authorId": "string",
-      "comments": [
-        {
-          "content": "string",
-          "username": "string",
-          "createdAt": "string",
-          "updatedAt": "string"
-        }
-      ],
-      "likes": [
-        {
-          "username": "string",
-          "createdAt": "string",
-          "updatedAt": "string"
-        }
-      ],
-      "isLiked": "boolean",
-      "likeCount": "number",
-      "createdAt": "string",
-      "updatedAt": "string",
-      "userDetail": {
-        "_id": "string",
-        "name": "string",
-        "username": "string",
-        "bio": "string"
-      },
-      "userComments": [
-        {
-          "username": "string",
-          "bio": "string"
-        }
-      ]
-    }
-  }
+  "_id": "string",
+  "userId": "string",
+  "gameId": "string",
+  "createdAt": "date-time",
+  "updatedAt": "date-time"
 }
 ```
 
-### Mutations
-
-#### `register(name: String, username: String, email: String, password: String): String`
-Register a new user.
-
-**Arguments:**
-- `name` (String): The name of the new user.
-- `username` (String): The username of the new user.
-- `email` (String): The email of the new user.
-- `password` (String): The password of the new user.
-
-**Response:**
+### User
 ```json
 {
-  "data": {
-    "register": "Success registered new user"
-  }
+  "_id": "string",
+  "username": "string",
+  "email": "string"
 }
-```
-
-#### `login(username: String, password: String): LoginResponse`
-Login a user.
-
-**Arguments:**
-- `username` (String): The username of the user.
-- `password` (String): The password of the user.
-
-**Response:**
-```json
-{
-  "data": {
-    "login": {
-      "access_token": "string"
-    }
-  }
-}
-```
-
-#### `logout: String`
-Logout the current user.
-
-**Response:**
-```json
-{
-  "data": {
-    "logout": "string"
-  }
-}
-```
-
-#### `addPost(content: String, tags: [String], imgUrl: String): String`
-Create a new post.
-
-**Arguments:**
-- `content` (String): The content of the post.
-- `tags` ([String]): The tags of the post.
-- `imgUrl` (String): The image URL of the post.
-
-**Response:**
-```json
-{
-  "data": {
-    "addPost": "Success add post"
-  }
-}
-```
-
-#### `addComment(postId: ID, content: String): String`
-Add a comment to a post.
-
-**Arguments:**
-- `postId` (ID): The ID of the post.
-- `content` (String): The content of the comment.
-
-**Response:**
-```json
-{
-  "data": {
-    "addComment": "Success add comment"
-  }
-}
-```
-
-#### `toggleLike(postId: ID): String`
-Toggle like on a post.
-
-**Arguments:**
-- `postId` (ID): The ID of the post.
-
-**Response:**
-```json
-{
-  "data": {
-    "toggleLike": "Added like" | "Removed like"
-  }
-}
-```
-
-#### `follow(followingId: ID): String`
-Follow or unfollow a user.
-
-**Arguments:**
-- `followingId` (ID): The ID of the user to follow or unfollow.
-
-**Response:**
-```json
-{
-  "data": {
-    "follow": "Followed user" | "Unfollowed user"
-  }
-}
-```
 ```
