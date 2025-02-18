@@ -2,7 +2,6 @@
 # Asik Games API
 
 API documentation for Asik Games  
-Version: 1.0.0
 
 ## Authentication
 
