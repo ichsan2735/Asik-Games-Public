@@ -1,0 +1,377 @@
+[
+    {
+        "name": "dota 2",
+        "slug": "dota-2",
+        "description": "Dota 2 is a multiplayer online battle arena (MOBA) game produced by ValveExternal link. It is a standalone game and follow up to Defense of the Ancients which is a modification for the Warcraft III game",
+        "excerpt": "multiplayer online battle arena (MOBA) game",
+        "price": 0,
+        "tags": [
+            "MOBA",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Dota-2%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Dota-2%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "League of Legends",
+        "slug": "league-of-legends",
+        "description": "League of Legends is a team-based strategy game where two teams of five powerful champions face off to destroy the other's base. Players choose from over 140 champions to make epic plays and secure kills.",
+        "excerpt": "team-based multiplayer online battle arena game",
+        "price": 0,
+        "tags": [
+            "MOBA",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22League-of-Legends%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22League-of-Legends%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Counter-Strike 2",
+        "slug": "counter-strike-2",
+        "description": "Counter-Strike 2 is a tactical first-person shooter that pits two teams against each other: the Terrorists and the Counter-Terrorists. Features modernized versions of classic CS maps and revolutionary new features.",
+        "excerpt": "tactical first-person shooter game",
+        "price": 0,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Counter-Strike-2%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Counter-Strike-2%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Minecraft",
+        "slug": "minecraft",
+        "description": "Minecraft is a sandbox game where players explore a blocky, procedurally generated 3D world with infinite terrain. Players can discover and extract raw materials, craft tools and items, build structures, and compete or cooperate with other players.",
+        "excerpt": "sandbox building and survival game",
+        "price": 299000,
+        "tags": [
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Minecraft%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Minecraft%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Grand Theft Auto V",
+        "slug": "grand-theft-auto-v",
+        "description": "Grand Theft Auto V is an action-adventure game set in the sprawling city of Los Santos. Players follow three criminals' interweaving stories while engaging in heists, missions, and various activities in an open world environment.",
+        "excerpt": "open-world action-adventure game",
+        "price": 599000,
+        "tags": [
+            "action",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Grand-Theft-Auto-V%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Grand-Theft-Auto-V%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "The Witcher 3",
+        "slug": "the-witcher-3",
+        "description": "The Witcher 3: Wild Hunt is an action role-playing game set in a dark fantasy world. Players control Geralt of Rivia, a monster hunter known as a Witcher, searching for his adopted daughter while dealing with dangerous creatures and political intrigue.",
+        "excerpt": "action role-playing game in a fantasy world",
+        "price": 499000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22The-Witcher-3%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22The-Witcher-3%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Red Dead Redemption 2",
+        "slug": "red-dead-redemption-2",
+        "description": "Red Dead Redemption 2 is an epic tale of life in America's unforgiving heartland. The game's vast and atmospheric world also provides the foundation for a brand new online multiplayer experience.",
+        "excerpt": "action-adventure game in the Wild West",
+        "price": 699000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Red-Dead-Redemption-2%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Red-Dead-Redemption-2%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Elden Ring",
+        "slug": "elden-ring",
+        "description": "Elden Ring is an action RPG set in a vast fantasy realm. Created by FromSoftware and George R.R. Martin, players explore the Lands Between, facing challenging enemies and uncovering the mysteries of the shattered Elden Ring.",
+        "excerpt": "open-world action RPG in a dark fantasy setting",
+        "price": 799000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Elden-Ring%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Elden-Ring%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Valorant",
+        "slug": "valorant",
+        "description": "Valorant is a free-to-play multiplayer tactical shooter where precise gunplay meets unique agent abilities. Teams of five players compete in objective-based game modes with one life per round.",
+        "excerpt": "tactical shooter with unique character abilities",
+        "price": 0,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Valorant%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Valorant%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Cyberpunk 2077",
+        "slug": "cyberpunk-2077",
+        "description": "Cyberpunk 2077 is an open-world action-adventure RPG set in Night City, a megalopolis obsessed with power, glamour, and body modification. Players take on the role of V, a mercenary seeking a one-of-a-kind implant.",
+        "excerpt": "open-world cyberpunk action RPG",
+        "price": 599000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Cyberpunk-2077%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Cyberpunk-2077%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Apex Legends",
+        "slug": "apex-legends",
+        "description": "Apex Legends is a free-to-play battle royale hero shooter where legendary characters with powerful abilities team up to battle for fame and fortune on the fringes of the Frontier.",
+        "excerpt": "free-to-play battle royale hero shooter",
+        "price": 0,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Apex-Legends%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Apex-Legends%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "FIFA 24",
+        "slug": "fifa-24",
+        "description": "FIFA 24 is the latest installment in the popular football simulation series. Features updated teams, improved gameplay mechanics, and various game modes including Career Mode and Ultimate Team.",
+        "excerpt": "football simulation sports game",
+        "price": 699000,
+        "tags": [
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22FIFA-24%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22FIFA-24%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "God of War Ragnarök",
+        "slug": "god-of-war-ragnarok",
+        "description": "God of War Ragnarök continues the epic journey of Kratos and Atreus through the nine realms of Norse mythology. Face the impending Ragnarök while dealing with personal conflicts and powerful enemies.",
+        "excerpt": "action-adventure game based on Norse mythology",
+        "price": 799000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22God-of-War-Ragnarok%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22God-of-War-Ragnarok%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Overwatch 2",
+        "slug": "overwatch-2",
+        "description": "Overwatch 2 is a team-based action game set in an optimistic future. Choose from a diverse cast of heroes and work together to complete objectives in various game modes.",
+        "excerpt": "team-based hero shooter game",
+        "price": 0,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Overwatch-2%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Overwatch-2%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Fortnite",
+        "slug": "fortnite",
+        "description": "Fortnite is a free-to-play battle royale game where 100 players fight to be the last person standing. Features building mechanics, seasonal events, and frequent collaborations with popular media franchises.",
+        "excerpt": "battle royale game with building mechanics",
+        "price": 0,
+        "tags": [
+            "multiplayer",
+            "FPS"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Fortnite%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Fortnite%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Final Fantasy XVI",
+        "slug": "final-fantasy-xvi",
+        "description": "Final Fantasy XVI is an action RPG set in the fantasy realm of Valisthea. Follow Clive Rosfield's tale of revenge and redemption in a world where Eikons and their dominants determine the fate of the realm.",
+        "excerpt": "action RPG in a high fantasy setting",
+        "price": 899000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Final-Fantasy-XVI%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Final-Fantasy-XVI%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Assassin's Creed Valhalla",
+        "slug": "assassins-creed-valhalla",
+        "description": "Assassin's Creed Valhalla is an action RPG that lets you become a legendary Viking raider. Explore England's Dark Ages and raid, grow your settlement, and build your political power in the quest to earn a place among the gods in Valhalla.",
+        "excerpt": "Viking-themed action RPG adventure",
+        "price": 599000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Assassins-Creed-Valhalla%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Assassins-Creed-Valhalla%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Hogwarts Legacy",
+        "slug": "hogwarts-legacy",
+        "description": "Hogwarts Legacy is an immersive, open-world action RPG set in the world of Harry Potter. Experience Hogwarts in the 1800s as you create your own character and embark on a dangerous journey to uncover a hidden truth of the wizarding world.",
+        "excerpt": "open-world action RPG in the Wizarding World",
+        "price": 799000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Hogwarts-Legacy%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Hogwarts-Legacy%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Resident Evil 4 Remake",
+        "slug": "resident-evil-4-remake",
+        "description": "Resident Evil 4 Remake is a reimagining of the 2005 survival horror classic. Play as Leon Kennedy on a mission to rescue the president's daughter in a mysterious European village infected by a mind-controlling parasite.",
+        "excerpt": "survival horror action game",
+        "price": 699000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Resident-Evil-4-Remake%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Resident-Evil-4-Remake%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Genshin Impact",
+        "slug": "genshin-impact",
+        "description": "Genshin Impact is a free-to-play action RPG set in the vast magical world of Teyvat. Players control multiple characters with unique elemental abilities, exploring the world and uncovering its mysteries.",
+        "excerpt": "open-world action RPG with gacha elements",
+        "price": 0,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Genshin-Impact%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Genshin-Impact%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Call of Duty Warzone",
+        "slug": "call-of-duty-warzone",
+        "description": "Call of Duty: Warzone is a free-to-play battle royale game set in the Call of Duty universe. Drop in, armor up, loot for rewards, and battle your way to the top across massive combat arenas.",
+        "excerpt": "free-to-play battle royale shooter",
+        "price": 0,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Call-of-Duty-Warzone%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Call-of-Duty-Warzone%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Dead Space Remake",
+        "slug": "dead-space-remake",
+        "description": "Dead Space Remake is a ground-up remake of the classic sci-fi survival horror game. Engineer Isaac Clarke battles horrific creatures called Necromorphs aboard the mining ship USG Ishimura while searching for his girlfriend.",
+        "excerpt": "sci-fi survival horror game",
+        "price": 699000,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Dead-Space-Remake%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Dead-Space-Remake%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Baldur's Gate 3",
+        "slug": "baldurs-gate-3",
+        "description": "Baldur's Gate 3 is a role-playing game set in the Dungeons & Dragons universe. Choose from various races and classes, make choices that matter, and embark on an epic adventure alone or with friends.",
+        "excerpt": "D&D-based fantasy RPG",
+        "price": 599000,
+        "tags": [
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Baldurs-Gate-3%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Baldurs-Gate-3%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Starfield",
+        "slug": "starfield",
+        "description": "Starfield is a next-generation role-playing game set amongst the stars. Create any character you want and explore with unparalleled freedom as you embark on an epic journey to answer humanity's greatest mystery.",
+        "excerpt": "space exploration RPG",
+        "price": 799000,
+        "tags": [
+            "FPS",
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Starfield%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Starfield%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Spider-Man 2",
+        "slug": "spider-man-2",
+        "description": "Marvel's Spider-Man 2 features both Peter Parker and Miles Morales as playable characters. Swing through New York City, face iconic villains including Venom, and experience an original story in this superhero action-adventure.",
+        "excerpt": "superhero action-adventure game",
+        "price": 899000,
+        "tags": [
+            "action"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Spider-Man-2%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Spider-Man-2%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    },
+    {
+        "name": "Street Fighter 6",
+        "slug": "street-fighter-6",
+        "description": "Street Fighter 6 represents the next evolution of the fighting game genre. Features new game modes, modern and classic control schemes, and enhanced visuals powered by the RE Engine.",
+        "excerpt": "competitive fighting game",
+        "price": 599000,
+        "tags": [
+            "multiplayer"
+        ],
+        "thumbnail": "https://image.pollinations.ai/prompt/game%20poster%20with%20titled%20%22Street-Fighter-6%22?width=1200&height=1602&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "images": "https://image.pollinations.ai/prompt/game%20image%20banner%20with%20titled%20%22Street-Fighter-6%22?width=1600&height=1000&seed=1737706443&enhance=true&nologo=true&model=flux",
+        "createdAt": "2025-01-26T06:50:47.112Z",
+        "updatedAt": "2025-01-26T06:50:47.112Z"
+    }
+]
